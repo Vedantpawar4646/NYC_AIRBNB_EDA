@@ -31,16 +31,7 @@
 
 ---
 
-## 📊 Visualizations
-*(Add your screenshots here)*
 
-### Price Distribution by Neighborhood
-![Boxplot](assets/boxplot_price.png)
-
-### Listings Map
-![NYC Map](assets/map_nyc.png)
-
----
 
 ## 🛠️ Tools Used
 * **Pandas:** Data manipulation and cleaning.
@@ -52,4 +43,5 @@
 ## 🚀 How to Run
 1.  Clone the repo.
 2.  Install requirements: `pip install pandas seaborn matplotlib`
+
 3.  Run the notebook: `jupyter notebook analysis.ipynb`
